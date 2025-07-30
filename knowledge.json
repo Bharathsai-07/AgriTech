@@ -1,0 +1,463 @@
+[
+  {
+    "id": "precision-agriculture",
+    "category": "Modern Farming Techniques",
+    "title": { "en": "Precision Agriculture", "hi": "सटीक कृषि" },
+    "summary": {
+      "en": "Precision Agriculture leverages GPS, IoT sensors, and data analytics to monitor soil health, moisture, and crop conditions. Farmers use variable-rate technology to apply water, fertilizers, and pesticides exactly where and when needed. This reduces input waste, lowers costs, and maximizes yields. Real-time field data and predictive models guide decision-making—improving sustainability and profitability across diverse farm sizes.",
+      "hi": "सटीक कृषि GPS, IoT सेंसर और डेटा विश्लेषण का उपयोग करके मिट्टी की स्थिति, आर्द्रता और फसल की सेहत की निगरानी करती है। परिवर्तनशील दर तकनीक से केवल आवश्यक स्थान और समय पर पानी, उर्वरक और कीटनाशक लगाया जाता है। इससे लागत कम होती है, अपव्यय घटता है और उत्पादन बढ़ता है। वास्तविक-समय डेटा और पूर्वानुमान मॉडल निर्णय-निर्माण को मार्गदर्शन देते हैं—दिग्गज और छोटे खेतों में स्थिरता व लाभप्रदता बढ़ाते हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://www.krishijagran.com/agriculture-world/what-is-precision-farming-and-how-is-it-helpful/",
+    "updated": "2025-07-29",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "hydroponics",
+    "category": "Modern Farming Techniques",
+    "title": { "en": "Hydroponics", "hi": "हाइड्रोपोनिक्स" },
+    "summary": {
+      "en": "Hydroponics is a soil-free cultivation method where plant roots are supported in inert media and fed a nutrient-rich water solution. This system delivers precise control over nutrient levels, pH, and oxygenation—accelerating plant growth and reducing water use by up to 90%. Common hydroponic setups include Deep Water Culture, Nutrient Film Technique, and Ebb & Flow—enabling high-density urban farms and year-round production.",
+      "hi": "हाइड्रोपोनिक्स एक बिन मिट्टी की खेती विधि है जिसमें पौधों की जड़ें निष्क्रिय माध्यम में समर्थित होती हैं और पोषक तत्वों से समृद्ध जल घोल पिलाया जाता है। यह प्रणाली पोषक स्तर, pH और ऑक्सीजन पर पूर्ण नियंत्रण देती है—पौधों की वृद्धि तेज करती है और पानी की खपत 90% तक कम करती है। प्रमुख सेटअप में डीप वॉटर कल्चर, न्यूट्रिएंट फिल्म तकनीक, और एब एंड फ्लो शामिल हैं—जो उच्च घनत्व वाली शहरी खेती और साल भर उत्पादन सक्षम करते हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=dLEVQw-bHhc",
+    "article": "https://learn.hydrobuilder.com/hydroponics-101/",
+    "updated": "2025-07-22",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "aquaponics",
+    "category": "Modern Farming Techniques",
+    "title": { "en": "Aquaponics", "hi": "एक्वापोनिक्स" },
+    "summary": {
+      "en": "Aquaponics integrates aquaculture (fish farming) with hydroponics: fish waste provides organic nutrients for plants, while plants filter and purify the water for fish. This closed-loop system conserves over 90% of water compared to conventional farming and yields both vegetables and protein-rich fish. Common species include tilapia and leafy greens. Aquaponics thrives in small urban spaces and can be scaled from backyard kits to commercial greenhouses.",
+      "hi": "एक्वापोनिक्स मत्स्यपालन (मछली पालन) और हाइड्रोपोनिक्स का संयोजन है: मछली का अपशिष्ट पौधों को जैविक पोषक तत्व देता है, जबकि पौधे पानी को शुद्ध करते हैं। यह बंद-लूप प्रणाली पारंपरिक खेती की तुलना में 90% से अधिक पानी बचाती है और सब्जियां व प्रोटीन युक्त मछली प्रतिफल देती है। आम प्रजातियों में तिलापिया और पत्तेदार सब्जियां शामिल हैं। यह शहरी क्षेत्रों में पनपती है और पिछवाड़े किट से व्यावसायिक ग्रीनहाउस तक पैमाना बढ़ाया जा सकता है।"
+    },
+    "video": "https://www.youtube.com/watch?v=1q_MN4kZRlY",
+    "article": "https://harisharandevgan.com/a-complete-guide-for-aquaponic-farming/",
+    "updated": "2025-05-04",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "vertical-farming",
+    "category": "Modern Farming Techniques",
+    "title": { "en": "Vertical Farming", "hi": "वर्टिकल खेती" },
+    "summary": {
+      "en": "Vertical farming grows crops in stacked, multi-layer trays within controlled indoor environments. LED lighting, hydroponics, and climate control maximize yields per square meter while reducing land use and pesticide need. Pioneering systems in urban centers cultivate leafy greens, herbs, and berries year-round, shortening supply chains and enhancing food security. System automation and renewable energy integration improve sustainability.",
+      "hi": "वर्टिकल खेती नियंत्रित इनडोर वातावरण में कई परतों वाली ट्रे में फसलें उगाती है। LED लाइटिंग, हाइड्रॉपोनिक्स, और जलवायु नियंत्रण भूमि उपयोग और कीटनाशक ज़रूरत को कम करते हुए प्रति वर्ग मीटर उत्पादन अधिकतम करते हैं। शहरी केंद्रों में साल भर पत्तेदार सब्जियां, जड़ी-बूटियाँ, और बेरीज़ उगाई जाती हैं—जो आपूर्ति श्रृंखलाओं को छोटा करती है और खाद्य सुरक्षा बढ़ाती है। स्वचालन और नवीकरणीय ऊर्जा एकीकरण स्थिरता में मदद करते हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=h4Jx3-w158U",
+    "article": "https://www.edengreen.com/blog-collection/what-is-vertical-farming",
+    "updated": "2025-07-02",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "aeroponics",
+    "category": "Modern Farming Techniques",
+    "title": { "en": "Aeroponics", "hi": "एरोपोनिक्स" },
+    "summary": {
+      "en": "Aeroponics suspends plant roots in an air or mist environment, delivering nutrient-rich mist at intervals. This maximizes oxygen to roots, accelerates growth, and conserves water. Tower-like systems fit small spaces, perfect for urban agriculture. Key challenges include pump reliability and mist nozzle clogging, but automated sensors and backup pumps mitigate risks. Aeroponics enables high-density, pesticide-free production of leafy greens and herbs.",
+      "hi": "एरोपोनिक्स पौधों की जड़ों को हवा या कुहरे वाले वातावरण में निलंबित करती है, जहाँ पोषक तत्वों वाला कुहरा अंतराल पर प्रदान किया जाता है। इससे जड़ों को अधिक ऑक्सीजन मिलता है, वृद्धि तेज होती है और पानी की बचत होती है। टॉवर-समान सिस्टम छोटे स्थानों के लिए उपयुक्त हैं। पंप विश्वसनीयता और कुहरे के छिद्र बंद होने की चुनौतियाँ होती हैं, लेकिन स्वचालित सेंसर और बैकअप पंप जोखिम कम करते हैं। इस विधि से बड़े घनत्व में कीटनाशक मुक्त पत्तेदार सब्जियां और जड़ी-बूटियाँ उगाई जाती हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=edtYDsMthC4",
+    "article": "https://www.xcubelabs.com/blog/aeroponics-farming-a-revolutionary-leap-in-sustainable-aeroponic-agriculture/",
+    "updated": "2024-07-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "polyhouse-farming",
+    "category": "Modern Farming Techniques",
+    "title": { "en": "Polyhouse Farming", "hi": "पॉलीहाउस खेती" },
+    "summary": {
+      "en": "Polyhouse farming uses plastic-covered structures to create a controlled microclimate for crops—protecting against extreme weather, pests, and diseases. Temperature, humidity, and ventilation are managed to optimize growth. Common crops include tomatoes, cucumbers, and capsicums. Polyhouses enable off-season production and up to 30% higher yields, but require capital investment and energy for cooling in tropical climates.",
+      "hi": "पॉलीहाउस खेती प्लास्टिक आवरणित संरचनाओं का उपयोग नियंत्रित माइक्रोक्लाइमेट बनाने के लिए करती है—जो चरम मौसम, कीटों और रोगों से रक्षा करती है। तापमान, आर्द्रता, और वेंटिलेशन को अनुकूलित किया जाता है। आम फसलें टमाटर, खीरा और शिमला मिर्च हैं। ऑफ-सीजन उत्पादन और 30% तक अधिक उत्पादन संभव होता है, पर उष्णकटिबंधीय क्षेत्रों में शीतलन के लिए पूंजी और ऊर्जा की आवश्यकता होती है।"
+    },
+    "video": "https://www.youtube.com/watch?v=dxvamSdJECc",
+    "article": "https://farmrise.bayer.com/en/expert-article/part-1-polyhouse-technology-and-its-benefits.html",
+    "updated": "2019-10-25",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "urban-rooftop-farming",
+    "category": "Modern Farming Techniques",
+    "title": { "en": "Urban Rooftop Farming", "hi": "शहरी रूफटॉप खेती" },
+    "summary": {
+      "en": "Urban rooftop farming converts flat roofs into productive gardens. Lightweight soil mixes, container beds, and drip irrigation systems grow vegetables, herbs, and ornamental plants. Benefits include reduced urban heat island effect, stormwater management, and local food production. Challenges involve structural load limits, access to water and sunlight, and building codes. Successful projects integrate rainwater harvesting and solar PV co-locations for energy self-sufficiency.",
+      "hi": "शहरी रूफटॉप खेती समतल छतों को उपजाऊ बागानों में बदल देती है। हल्की मिट्टी के मिश्रण, कंटेनर बेड और ड्रिप सिंचाई सिस्टम सब्जियां, जड़ी-बूटियाँ और सजावटी पौधे उगाते हैं। लाभों में शहरी गर्मी में कमी, वर्षाजल प्रबंधन, और स्थानीय खाद्य उत्पादन शामिल हैं। चुनौतियों में संरचनात्मक भार सीमा, पानी और धूप की उपलब्धता, और निर्माण कोड्स शामिल हैं। सफल परियोजनाएँ वर्षाजल संचयन और सौर पीवी एकीकरण के साथ ऊर्जा आत्म-निर्भरता प्रदान करती हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=JRQw6fdGgQ8",
+    "article": "https://www.sciencedirect.com/science/article/pii/S0169204619300619",
+    "updated": "2023-05-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "integrated-pest-management",
+    "category": "Modern Farming Techniques",
+    "title": { "en": "Integrated Pest Management", "hi": "एकीकृत कीट प्रबंधन" },
+    "summary": {
+      "en": "IPM combines cultural, biological, and chemical methods to manage pests sustainably. It emphasizes monitoring pest populations, using resistant varieties, and applying pesticides only when thresholds are exceeded. Beneficial insects, crop rotation, and pheromone traps reduce reliance on chemicals. IPM minimizes environmental impact, delays resistance development, and supports ecosystem health.",
+      "hi": "IPM सांस्कृतिक, जैविक और रासायनिक तरीकों को संयोजित करके कीटों का सतत् प्रबंधन करता है। यह कीट आबादी की निगरानी, प्रतिरोधी किस्मों का उपयोग, और रासायनिक नियंत्रण तभी करने पर जोर देता है जब कीट सीमा पार हो। उपयोगी कीट, फसल चक्रण, और फेरोमोन जाल रासायनिक निर्भरता कम करते हैं। IPM पर्यावरणीय प्रभाव कम करता है, प्रतिरोध को धीमा करता है, और पारिस्थितिकी तंत्र का समर्थन करता है।"
+    },
+    "video": "https://www.youtube.com/watch?v=0HDaDfz0R2Q",
+    "article": "https://eos.com/blog/integrated-pest-management/",
+    "updated": "2025-02-21",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "smart-irrigation",
+    "category": "Modern Farming Techniques",
+    "title": { "en": "Smart Irrigation", "hi": "स्मार्ट सिंचाई" },
+    "summary": {
+      "en": "Smart irrigation uses soil moisture sensors, weather forecasts, and AI algorithms to optimize watering schedules. Automated valves and IoT connectivity reduce water use by up to 50%, prevent overwatering, and cut labor costs. Systems integrate with farm management platforms to deliver real-time alerts and analytics—enhancing resource efficiency and crop yields in both smallholder and commercial operations.",
+      "hi": "स्मार्ट सिंचाई मिट्टी की नमी सेंसर, मौसम पूर्वानुमान और AI एल्गोरिथम का उपयोग सिंचाई कार्यक्रम का अनुकूलन करने के लिए करती है। स्वचालित वाल्व और IoT कनेक्टिविटी पानी की खपत 50% तक कम करती है, अधिक सिंचाई रोकती है, और श्रम लागत घटाती है। सिस्टम वास्तविक-समय चेतावनी और विश्लेषण प्रदान करने के लिए फार्म प्रबंधन प्लेटफ़ॉर्म से जुड़ती हैं—जो संसाधन दक्षता और फसल उत्पादन बढ़ाती हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=aq5jabN_ZSw",
+    "article": "https://forwardfooding.com/blog/foodtech-trends-and-insights/water-tech-smart-irrigation-technologies-for-sustainable-agriculture/",
+    "updated": "2025-02-20",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "soilless-farming",
+    "category": "Modern Farming Techniques",
+    "title": { "en": "Soil-less Farming", "hi": "मिट्टी रहित खेती" },
+    "summary": {
+      "en": "Soil-less farming encompasses hydroponics, aeroponics, and aquaponics—growing crops without soil. These methods reduce land use, control nutrient delivery, and cut water consumption by up to 90%. They enable urban, rooftop, and indoor farms that produce pesticide-free vegetables year-round in controlled environments.",
+      "hi": "मिट्टी रहित खेती में हाइड्रोपोनिक्स, एरोपोनिक्स, और एक्वापोनिक्स शामिल हैं—मिट्टी के बिना फसल उगाना। ये विधियां भूमि उपयोग कम करती हैं, पोषक तत्व वितरण नियंत्रित करती हैं, और पानी की खपत 90% तक घटाती हैं। ये शहरी, रूफटॉप, और इनडोर फार्मों को नियंत्रित वातावरण में साल भर कीटनाशक रहित सब्जियां उगाने में सक्षम बनाती हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=dLEVQw-bHhc",
+    "article": "https://en.wikipedia.org/wiki/Soilless_culture",
+    "updated": "2025-01-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "crop-rotation",
+    "category": "Traditional & Sustainable Techniques",
+    "title": { "en": "Crop Rotation", "hi": "फसल चक्रण" },
+    "summary": {
+      "en": "Crop rotation alternates plant families on the same field across seasons—improving soil fertility, breaking pest lifecycles, and reducing disease risk without chemicals.",
+      "hi": "फसल चक्रण में अलग-अलग सीज़न में एक ही खेत में विभिन्न पौधों का प्रतिस्थापन होता है—यह मिट्टी की उर्वरता बढ़ाता है, कीटों के जीवन चक्र को तोड़ता है, और रासायनिक उपयोग के बिना रोग का जोखिम कम करता है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Crop_rotation",
+    "updated": "2025-01-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "intercropping",
+    "category": "Traditional & Sustainable Techniques",
+    "title": { "en": "Intercropping", "hi": "इंटरक्रॉपिंग" },
+    "summary": {
+      "en": "Intercropping grows two or more crops together in the same field—enhancing biodiversity, reducing weeds and pests, and optimizing land use by pairing complementary species.",
+      "hi": "इंटरक्रॉपिंग में एक ही खेत में दो या अधिक फसलें एक साथ उगाई जाती हैं—जो जैव विविधता बढ़ाती है, खरपतवार और कीट कम करती है, और पूरक प्रजातियों के संयोजन से भूमि उपयोग अनुकूलित करती है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Intercropping",
+    "updated": "2025-01-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "natural-pest-control",
+    "category": "Traditional & Sustainable Techniques",
+    "title": { "en": "Natural Pest Control", "hi": "प्राकृतिक कीट नियंत्रण" },
+    "summary": {
+      "en": "Natural pest control uses predators (ladybugs), biopesticides, and companion planting—reducing chemical inputs while maintaining ecosystem balance and crop health.",
+      "hi": "प्राकृतिक कीट नियंत्रण शिकारी (लेडीबग), जैव-कीटनाशक और सहबाधक पौधों का उपयोग करता है—कीटनाशकों को कम करके पारिस्थितिकी संतुलन और फसल स्वास्थ्य बनाए रखता है।"
+    },
+    "video": "https://www.youtube.com/watch?v=0HDaDfz0R2Q",
+    "article": "https://extension.umn.edu/natural-pest-control",
+    "updated": "2025-03-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "mixed-farming",
+    "category": "Traditional & Sustainable Techniques",
+    "title": { "en": "Mixed Farming", "hi": "मिश्रित कृषि" },
+    "summary": {
+      "en": "Mixed farming combines crops and livestock on the same farm—livestock manure enriches soil fertility, and crop residues feed animals, creating a sustainable loop.",
+      "hi": "मिश्रित कृषि में एक ही किसान में फसलें और पशुपालन दोनों किए जाते हैं—पशु गोबर मिट्टी की उर्वरता बढ़ाता है, और फसल अवशेष पशुओं को भोजन देते हैं, जिससे सतत् चक्र बनता है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Mixed_farming",
+    "updated": "2025-01-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "mulching",
+    "category": "Traditional & Sustainable Techniques",
+    "title": { "en": "Mulching", "hi": "मल्चिंग" },
+    "summary": {
+      "en": "Mulching covers soil with organic materials—conserving moisture, suppressing weeds, regulating soil temperature, and adding nutrients as it decomposes.",
+      "hi": "मल्चिंग में मिट्टी पर जैविक सामग्री की परत डाली जाती है—नमी बनाए रखती है, खरपतवार कम करती है, मिट्टी का तापमान नियंत्रित करती है और विघटन पर पोषक तत्व जोड़ती है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Mulch",
+    "updated": "2025-01-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "rainwater-harvesting",
+    "category": "Traditional & Sustainable Techniques",
+    "title": { "en": "Rainwater Harvesting", "hi": "वर्षा जल संचयन" },
+    "summary": {
+      "en": "Rainwater harvesting captures runoff for storage—in cisterns or ponds—for irrigation and groundwater recharge, reducing reliance on external sources.",
+      "hi": "वर्षा जल संचयन वर्षाजल को भंडारण (सिस्टरन या तालाब) के लिए इकट्ठा करता है—जिसे सिंचाई और भूजल पुनर्भरण के लिए उपयोग किया जाता है, बाहरी स्रोतों पर निर्भरता कम होती है।"
+    },
+    "video": "https://www.youtube.com/watch?v=dxvamSdJECc",
+    "article": "https://en.wikipedia.org/wiki/Rainwater_harvesting",
+    "updated": "2025-07-30",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "biofertilizer-use",
+    "category": "Traditional & Sustainable Techniques",
+    "title": { "en": "Biofertilizer Use", "hi": "जैव उर्वरक उपयोग" },
+    "summary": {
+      "en": "Biofertilizers contain beneficial microbes (Rhizobium, Azotobacter) that fix nitrogen or solubilize phosphorus—enhancing soil fertility without chemical fertilizers.",
+      "hi": "जैव उर्वरक में लाभकारी सूक्ष्मजीव (राइजोबियम, अजोटोबैक्टर) होते हैं जो नाइट्रोजन तय करते हैं या फास्फोरस घुलनशील बनाते हैं—जो रासायनिक उर्वरकों के बिना मिट्टी की उर्वरता बढ़ाते हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Biofertilizer",
+    "updated": "2025-06-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "drip-irrigation",
+    "category": "Water & Irrigation Methods",
+    "title": { "en": "Drip Irrigation", "hi": "ड्रिप सिंचाई" },
+    "summary": {
+      "en": "Drip irrigation delivers water directly to plant roots through emitters—reducing evaporation and runoff by up to 60%, and allowing precise scheduling with timers or soil-moisture sensors.",
+      "hi": "ड्रिप सिंचाई पानी को सीधे पौधों की जड़ों तक इमिटर के माध्यम से पहुँचाती है—जिससे वाष्पीकरण और अपवाह 60% तक कम होता है, और टाइमर या मिट्टी की नमी सेंसर से सटीक सिंचाई संभव होती है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Drip_irrigation",
+    "updated": "2025-04-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "sprinkler-irrigation",
+    "category": "Water & Irrigation Methods",
+    "title": { "en": "Sprinkler Irrigation", "hi": "स्प्रिंकलर सिंचाई" },
+    "summary": {
+      "en": "Sprinkler irrigation sprays water over crops through overhead nozzles—simulating rainfall and enabling uniform coverage on uneven terrain.",
+      "hi": "स्प्रिंकलर सिंचाई छतरीदार नोजलों के माध्यम से फसलों पर पानी छिड़कती है—जिससे बारिश की नकल होती है और असमान भू-भाग पर समरूप कवरेज मिलती है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Sprinkler_irrigation",
+    "updated": "2025-04-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "canal-system",
+    "category": "Water & Irrigation Methods",
+    "title": { "en": "Canal System", "hi": "नहर प्रणाली" },
+    "summary": {
+      "en": "Canal systems divert river or reservoir water through channels to fields—providing large-scale irrigation but requiring levees, pumping, and sediment management.",
+      "hi": "नहर प्रणाली नदी या जलाशय का पानी खेतों तक चैनलों के माध्यम से ले जाती है—जो बड़े पैमाने पर सिंचाई प्रदान करती है, लेकिन बांध, पम्पिंग और तलछट प्रबंधन की आवश्यकता होती है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Irrigation_canal",
+    "updated": "2025-04-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "rainfed-farming",
+    "category": "Water & Irrigation Methods",
+    "title": { "en": "Rainfed Farming", "hi": "वर्षा-निर्भर खेती" },
+    "summary": {
+      "en": "Rainfed farming relies solely on rainfall for water—suitable for drought-tolerant crops and soil moisture conservation practices like contour bunding and mulching to optimize yields.",
+      "hi": "वर्षा-निर्भर खेती केवल वर्षा जल पर निर्भर करती है—सूखा सहिष्णु फसलों और मिट्टी की नमी संरक्षण तकनीक जैसे कंटूर बंडिंग और मल्चिंग से उत्पादन अनुकूलित करती है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Rain-fed_agriculture",
+    "updated": "2025-04-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "micro-irrigation",
+    "category": "Water & Irrigation Methods",
+    "title": { "en": "Micro Irrigation", "hi": "सूक्ष्म सिंचाई" },
+    "summary": {
+      "en": "Micro irrigation includes drip and micro-sprinklers that apply water slowly at root level—maximizing efficiency and reducing fungal diseases by keeping surfaces dry.",
+      "hi": "सूक्ष्म सिंचाई में ड्रिप और सूक्ष्म-स्prिंकलर शामिल हैं जो जड़ स्तर पर धीरे-धीरे पानी पहुंचाते हैं—प्रभावकारिता बढ़ाते हैं और सतहों को सूखा रखकर फफूंद रोग कम करते हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Microirrigation",
+    "updated": "2025-04-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "composting",
+    "category": "Soil & Fertility Management",
+    "title": { "en": "Composting", "hi": "कम्पोस्टिंग" },
+    "summary": {
+      "en": "Composting recycles organic waste (crop residues, kitchen scraps) into nutrient-rich humus—improving soil structure, microbial activity, and water retention naturally.",
+      "hi": "कम्पोस्टिंग जैविक अपशिष्ट (फसल अवशेष, रसोई का कचरा) को पोषक तत्वों से भरपूर ह्यूमस में परिवर्तित करता है—जो मिट्टी की बनावट, सूक्ष्मजीव गतिविधि और जल धारण क्षमता को प्राकृतिक रूप से बढ़ाता है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Compost",
+    "updated": "2025-07-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "vermicomposting",
+    "category": "Soil & Fertility Management",
+    "title": { "en": "Vermicomposting", "hi": "कृमिकीट कम्पोस्टिंग" },
+    "summary": {
+      "en": "Vermicomposting uses earthworms to convert organic waste into high-quality compost—enhancing nutrient availability and promoting beneficial microbial populations in soil.",
+      "hi": "कृमिकीट कम्पोस्टिंग में पृथ्वी कीड़ों का उपयोग जैविक अपशिष्ट को उच्च गुणवत्ता वाले खाद में बदलने के लिए किया जाता है—जो पोषक तत्व उपलब्धता बढ़ाता है और मिट्टी में लाभकारी सूक्ष्मजीवों को प्रोत्साहित करता है।"
+    },
+    "video": "https://www.youtube.com/watch?v=dLEVQw-bHhc",
+    "article": "https://en.wikipedia.org/wiki/Vermicomposting",
+    "updated": "2025-06-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "green-manuring",
+    "category": "Soil & Fertility Management",
+    "title": { "en": "Green Manuring", "hi": "हरित खाद" },
+    "summary": {
+      "en": "Green manuring grows leguminous cover crops (sunhemp, dhaincha) and incorporates them into soil—boosting organic matter, nitrogen content, and soil structure.",
+      "hi": "हरित खाद में मूत्र उत्पादक आवरण फसलें (सनहैम्प, धैंचा) उगाई जाती हैं और मिट्टी में मिलाई जाती हैं—जो कार्बनिक पदार्थ, नाइट्रोजन सामग्री, और मिट्टी की बनावट बढ़ाती हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Green_manure",
+    "updated": "2025-05-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "soil-testing",
+    "category": "Soil & Fertility Management",
+    "title": { "en": "Soil Testing", "hi": "मिट्टी परीक्षण" },
+    "summary": {
+      "en": "Soil testing measures nutrient levels (N, P, K) and pH to guide fertilizer application—optimizing crop health, reducing costs, and preventing nutrient imbalances.",
+      "hi": "मिट्टी परीक्षण पोषक तत्व स्तर (N, P, K) और pH मापता है ताकि उर्वरक प्रतिबंधित मात्रा में लगाया जा सके—फसल स्वास्थ्य अनुकूलित, लागत कम, और पोषक तत्त्व असंतुलन रोकता है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Soil_test",
+    "updated": "2025-05-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "ph-balancing",
+    "category": "Soil & Fertility Management",
+    "title": { "en": "pH Balancing", "hi": "pH संतुलन" },
+    "summary": {
+      "en": "Adjusting soil pH with lime or sulfur ensures optimal nutrient availability—lime raises pH in acidic soils; sulfur lowers pH in alkaline soils to match crop needs.",
+      "hi": "चूना या सल्फर से मिट्टी का pH संतुलित करना पोषक तत्व उपलब्धता सुनिश्चित करता है—चूना अम्लीय मिट्टी में pH बढ़ाता है; सल्फर क्षारीय मिट्टी में फसल की आवश्यकताओं के अनुसार pH घटाता है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Soil_pH",
+    "updated": "2025-07-15",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "solar-drying",
+    "category": "Post-Harvest & Storage",
+    "title": { "en": "Solar Drying", "hi": "सौर सुखाना" },
+    "summary": {
+      "en": "Solar drying uses sun-heated air to remove moisture from grains, fruits, and vegetables—preserving nutrients and flavor without fossil-fuel energy.",
+      "hi": "सौर सुखाना धूप से गर्म हवा का उपयोग अनाज, फल, और सब्जियों से नमी निकालने में करता है—बिना जीवाश्म ईंधन के पोषक तत्व और स्वाद सुरक्षित रखता है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Solar_drying",
+    "updated": "2025-07-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "cold-storage",
+    "category": "Post-Harvest & Storage",
+    "title": { "en": "Cold Storage", "hi": "कोल्ड स्टोरेज" },
+    "summary": {
+      "en": "Cold storage maintains controlled low temperatures to slow microbial spoilage of fruits, vegetables and seeds—extending shelf life and preserving quality.",
+      "hi": "कोल्ड स्टोरेज नियंत्रित कम तापमान बनाए रखता है जिससे फल, सब्जियां और बीजों में सूक्ष्मजीवीय सड़न धीमी होती है—शेल्फ लाइफ बढ़ती है और गुणवत्ता सुरक्षित रहती है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Cold_storage",
+    "updated": "2025-06-15",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "warehouse-techniques",
+    "category": "Post-Harvest & Storage",
+    "title": { "en": "Warehouse Techniques", "hi": "गोदाम तकनीक" },
+    "summary": {
+      "en": "Modern warehouses use pallet racking, ventilation, and temperature control to store grains and perishables safely—integrating monitoring sensors and fumigation chambers to prevent pests.",
+      "hi": "आधुनिक गोदाम पलेट रैकिंग, वेंटिलेशन, और तापमान नियंत्रण का उपयोग अनाज और नाशवान वस्तुओं को सुरक्षित रूप से संग्रहित करने के लिए करते हैं—कीटों को रोकने के लिए निगरानी सेंसर और धूम्रपान कक्ष का उपयोग करते हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://www.sciencedirect.com/topics/engineering/warehouse-design",
+    "updated": "2025-07-01",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "grain-silos",
+    "category": "Post-Harvest & Storage",
+    "title": { "en": "Grain Silos", "hi": "अनाज के सिलोस" },
+    "summary": {
+      "en": "Grain silos are vertical, airtight storage towers that protect large volumes of grain from pests, moisture, and spoilage—enabling long-term bulk storage.",
+      "hi": "अनाज के सिलोस ऊर्ध्वाधर, हवा रोधक स्टोरेज टावर होते हैं जो बड़े मात्रा में अनाज को कीट, नमी, और सड़न से बचाते हैं—जो दीर्घकालिक थोक भंडारण संभव बनाते हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Silo",
+    "updated": "2025-05-10",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "moisture-control-packaging",
+    "category": "Post-Harvest & Storage",
+    "title": {
+      "en": "Moisture Control Packaging",
+      "hi": "नमी नियंत्रण पैकेजिंग"
+    },
+    "summary": {
+      "en": "Moisture control packaging uses desiccant packets or barrier films to maintain optimal humidity inside sealed containers—preventing mold and spoilage of dried goods.",
+      "hi": "नमी नियंत्रण पैकेजिंग में सील कंटेनरों के अंदर आदर्श आर्द्रता बनाए रखने के लिए डेसिकैंट पैकेट या अवरोधक फिल्मों का उपयोग होता है—जो सूखे माल में फफूंद और सड़न से बचाता है।"
+    },
+    "video": "https://www.youtube.com/watch?v=JE_iHdfCjV4",
+    "article": "https://en.wikipedia.org/wiki/Moisture_control_packaging",
+    "updated": "2025-07-05",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "blockchain-traceability",
+    "category": "Agri-Tech Innovations",
+    "title": { "en": "Blockchain Traceability", "hi": "ब्लॉकचेन ट्रेसबिलिटी" },
+    "summary": {
+      "en": "Blockchain traceability records every step of the supply chain—from seed to shelf—on an immutable ledger. Consumers scan QR codes to verify origin and handling history, ensuring food safety and fair trade compliance.",
+      "hi": "ब्लॉकचेन ट्रेसबिलिटी आपूर्ति श्रृंखला के प्रत्येक चरण को—बीज से प्रोडक्ट तक—एक अपरिवर्तनीय लेजर पर दर्ज करती है। उपभोक्ता क्यूआर कोड स्कैन करके उत्पत्ति और हैंडलिंग इतिहास सत्यापित करते हैं, खाने की सुरक्षा और निष्पक्ष व्यापार सुनिश्चित होती है।"
+    },
+    "video": "https://www.youtube.com/watch?v=UdV_EAzE4wQ",
+    "article": "https://www.ibm.com/blockchain/solutions/food-trust",
+    "updated": "2025-05-15",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "drones-in-agriculture",
+    "category": "Agri-Tech Innovations",
+    "title": { "en": "Drones in Agriculture", "hi": "कृषि में ड्रोन" },
+    "summary": {
+      "en": "Drones capture high-resolution aerial images to map field health, detect stress zones, and guide targeted spraying. RGB, multispectral, and thermal sensors inform decisions on irrigation, nutrient application, and pest control.",
+      "hi": "ड्रोन उच्च-रिज़ॉल्यूशन हवाई चित्र लेते हैं ताकि क्षेत्र की सेहत का मानचित्रण हो, तनाव क्षेत्र पहचाने जाएँ, और लक्षित छिड़काव मार्गदर्शित हो। RGB, बहुस्पेक्ट्रल, और थर्मल सेंसर सिंचाई, पोषक तत्व अनुप्रयोग, और कीट नियंत्रण के निर्णयों को जानकारी देते हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=bbD8fJ5_1_Q",
+    "article": "https://www.agrifarming.in/drones-in-agriculture",
+    "updated": "2025-04-10",
+    "sourceType": "seeded"
+  },
+  {
+    "id": "ai-based-weather-prediction",
+    "category": "Agri-Tech Innovations",
+    "title": {
+      "en": "AI-Based Weather Prediction",
+      "hi": "AI आधारित मौसम पूर्वानुमान"
+    },
+    "summary": {
+      "en": "AI models analyze historical and satellite data for hyperlocal weather forecasts—predicting rainfall, temperature, and humidity with higher accuracy. Farmers use 7-day forecasts to optimize planting and irrigation schedules.",
+      "hi": "AI मॉडल ऐतिहासिक और उपग्रह डेटा का विश्लेषण कर हाइपरलोकल मौसम पूर्वानुमान देते हैं—बारिश, तापमान, और आर्द्रता का उच्च सटीकता से अनुमान लगाते हैं। किसान 7-दिन के पूर्वानुमान का उपयोग रोपण और सिंचाई समय सारिणी के अनुकूलन के लिए करते हैं।"
+    },
+    "video": "https://www.youtube.com/watch?v=7q7R8ePbBXQ",
+    "article": "https://www.weatherbit.io/ag-weather-api-forecast",
+    "updated": "2025-07-15",
+    "sourceType": "seeded"
+  }
+]

@@ -1,0 +1,434 @@
+{
+  "app": {
+    "name": "Agri AI",
+    "tagline": "Your Intelligent Farming Companion"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "detect": "Disease Detection",
+    "chatbot": "AgriBot",
+    "news": "News",
+    "schemes": "Schemes",
+    "hub": "Knowledge Hub",
+    "profile": "Profile",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to your farming dashboard",
+      "email": "Email Address",
+      "password": "Password",
+      "remember": "Remember me",
+      "forgot": "Forgot password?",
+      "submit": "Sign in",
+      "signing": "Signing in...",
+      "noAccount": "New to Agri AI?",
+      "createAccount": "Create your account"
+    },
+    "register": {
+      "title": "Create your account",
+      "subtitle": "Join thousands of smart farmers",
+      "name": "Full Name",
+      "email": "Email Address",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "region": "Region/State",
+      "language": "Language",
+      "terms": "I agree to the Terms of Service and Privacy Policy",
+      "submit": "Create account",
+      "creating": "Creating account...",
+      "hasAccount": "Already have an account?",
+      "signIn": "Sign in to your account"
+    },
+    "logout": {
+      "success": "Logged out successfully"
+    },
+    "validation": {
+      "nameRequired": "Name must be at least 2 characters",
+      "emailInvalid": "Please enter a valid email address",
+      "passwordMin": "Password must be at least 6 characters",
+      "passwordMatch": "Passwords don't match",
+      "regionRequired": "Please select your region",
+      "languageRequired": "Please select your preferred language"
+    }
+  },
+  "dashboard": {
+    "greeting": {
+      "morning": "Good Morning",
+      "afternoon": "Good Afternoon",
+      "evening": "Good Evening",
+      "subtitle": "Here's what's happening on your farm today"
+    },
+    "stats": {
+      "temperature": "Temperature",
+      "humidity": "Humidity",
+      "season": "Season",
+      "activeCrops": "Active Crops"
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "detectDisease": "Detect Disease",
+      "askAgriBot": "Ask AgriBot",
+      "latestNews": "Latest News",
+      "knowledgeHub": "Knowledge Hub"
+    },
+    "cropCalendar": {
+      "title": "Crop Calendar",
+      "subtitle": "Manage your crop lifecycle with personalized timelines",
+      "currentSeason": "Current Season",
+      "nextActivity": "Irrigation due in 2 days",
+      "activeCropsTitle": "Active Crops",
+      "addCrop": "Add Crop",
+      "addFirstCrop": "Add Your First Crop",
+      "searchPlaceholder": "Search crops...",
+      "noCrops": {
+        "title": "No crops found",
+        "description": "Start by adding your first crop to create a personalized calendar"
+      },
+      "filters": {
+        "allStages": "All Stages",
+        "allStatus": "All Status"
+      },
+      "stages": {
+        "landPreparation": "Land Preparation",
+        "sowing": "Sowing",
+        "irrigation": "Irrigation",
+        "pestControl": "Pest Control",
+        "fertilizing": "Fertilizing",
+        "flowering": "Flowering",
+        "harvesting": "Harvesting",
+        "postHarvest": "Post Harvest"
+      },
+      "status": {
+        "completed": "Completed",
+        "urgent": "Urgent",
+        "upcoming": "Upcoming",
+        "overdue": "Overdue"
+      },
+      "timeline": {
+        "dueToday": "Due today",
+        "dueTomorrow": "Due tomorrow",
+        "dueInDays": "Due in {{days}} days",
+        "overdueDays": "Overdue by {{days}} days"
+      },
+      "tips": "Tips & Recommendations",
+      "enableAlert": "Enable Alert",
+      "disableAlert": "Disable Alert",
+      "markComplete": "Mark as Complete",
+      "markIncomplete": "Mark as Incomplete",
+      "createCrop": {
+        "title": "Create New Crop Calendar",
+        "cropType": "Crop Type",
+        "cropName": "Crop Name",
+        "variety": "Variety (Optional)",
+        "season": "Season",
+        "soilType": "Soil Type",
+        "state": "State",
+        "district": "District",
+        "fieldSize": "Field Size",
+        "plantingDate": "Planting Date",
+        "expectedHarvestDate": "Expected Harvest Date",
+        "selectCropType": "Select crop type",
+        "selectSeason": "Select season",
+        "selectSoilType": "Select soil type",
+        "create": "Create Calendar"
+      }
+    },
+    "weather": {
+      "title": "Weather",
+      "humidity": "Humidity",
+      "wind": "Wind",
+      "rainChance": "Rain Chance",
+      "feelsLike": "Feels Like",
+      "farmingActivities": "Farming Activities",
+      "weatherAlerts": "Weather Alerts",
+      "forecast": "3-Day Forecast",
+      "lastUpdated": "Last updated",
+      "loading": "Loading weather data...",
+      "error": "Failed to load weather data",
+      "tryAgain": "Try again",
+      "useCurrentLocation": "Use current location",
+      "usingCurrentLocation": "Using current location",
+      "activities": {
+        "irrigation": "Irrigation",
+        "spraying": "Spraying",
+        "harvesting": "Harvesting",
+        "sowing": "Sowing"
+      },
+      "conditions": {
+        "tooHot": "Too hot",
+        "tooWindy": "Too windy",
+        "goodConditions": "Good conditions",
+        "tooWet": "Too wet",
+        "tooCold": "Too cold"
+      }
+    },
+    "diseaseAlerts": {
+      "title": "Disease Alerts",
+      "checkCrops": "Check My Crops",
+      "types": {
+        "warning": "Warning",
+        "advisory": "Advisory", 
+        "detection": "Detection"
+      },
+      "noAlerts": "No active disease alerts"
+    },
+    "agriBot": {
+      "title": "Ask AgriBot",
+      "subtitle": "Get instant answers to your farming questions",
+      "startChat": "Start Chatting"
+    },
+    "latestUpdates": {
+      "title": "Latest Updates",
+      "viewAll": "View all"
+    },
+    "notifications": {
+      "urgentTasks": "Urgent Farm Tasks",
+      "markAllRead": "Mark all read",
+      "noUrgentTasks": "No urgent tasks right now",
+      "allCaughtUp": "You're all caught up! 🎉",
+      "viewAllTasks": "View All Tasks in Calendar",
+      "dueToday": "Due today",
+      "dueTomorrow": "Due tomorrow",
+      "dueInDays": "Due in {{days}} days",
+      "overdueDays": "Overdue by {{days}} days"
+    }
+  },
+  "detect": {
+    "title": "Disease Detection",
+    "subtitle": "Powered by CultiKure AI",
+    "upload": {
+      "title": "Upload Plant Image",
+      "description": "Take a photo or upload an image of the affected plant",
+      "takePhoto": "Take Photo",
+      "uploadImage": "Upload Image",
+      "analyze": "Analyze Image",
+      "analyzing": "Analyzing..."
+    },
+    "tips": {
+      "title": "Tips for Better Results",
+      "lighting": "Ensure good lighting when taking photos",
+      "focus": "Focus on the affected area of the plant",
+      "quality": "Avoid blurry or distant images",
+      "symptoms": "Include leaves, stems, or fruits showing symptoms"
+    },
+    "results": {
+      "title": "Detection Results",
+      "disease": "Disease Detected",
+      "confidence": "Confidence",
+      "treatment": "Treatment Recommendations",
+      "prevention": "Prevention Measures",
+      "download": "Download Report"
+    },
+    "noAnalysis": {
+      "title": "No Analysis Yet",
+      "description": "Upload an image of your plant to get started with disease detection"
+    }
+  },
+  "chatbot": {
+    "title": "AgriBot Assistant",
+    "status": "Online • Multilingual Support",
+    "placeholder": "Ask me anything about farming...",
+    "welcome": "Hello! I'm AgriBot, your farming assistant. I can help you with crop management, disease identification, government schemes, and farming techniques. How can I assist you today?",
+    "suggestions": {
+      "title": "Try asking:",
+      "tomato": "How to grow tomatoes in Kharif season?",
+      "pmkisan": "What is PM Kisan Yojana?",
+      "irrigation": "Best irrigation methods for rice?",
+      "pest": "How to control pest in cotton?",
+      "organic": "Organic farming techniques",
+      "weather": "Weather impact on crops"
+    }
+  },
+  "news": {
+    "title": "Agricultural News",
+    "search": "Search news...",
+    "categories": {
+      "all": "All News",
+      "central": "Central Schemes",
+      "state": "State Schemes",
+      "market": "Market Updates",
+      "weather": "Weather Alerts",
+      "technology": "Technology"
+    },
+    "filters": {
+      "category": "Category",
+      "region": "Region"
+    },
+    "readMore": "Read more",
+    "source": "Source",
+    "noNews": {
+      "title": "No news found",
+      "description": "Try adjusting your search criteria or filters"
+    }
+  },
+  "schemes": {
+    "title": "Government Schemes",
+    "search": "Search schemes...",
+    "categories": {
+      "all": "All Schemes",
+      "subsidy": "Subsidies",
+      "loan": "Loans",
+      "insurance": "Insurance",
+      "training": "Training",
+      "equipment": "Equipment"
+    },
+    "types": {
+      "all": "All",
+      "central": "Central",
+      "state": "State"
+    },
+    "details": {
+      "amount": "Amount",
+      "beneficiaries": "Beneficiaries",
+      "deadline": "Deadline",
+      "eligibility": "Eligibility",
+      "documents": "Required Documents",
+      "viewDetails": "View Details",
+      "applyNow": "Apply Now"
+    },
+    "status": {
+      "active": "Active",
+      "upcoming": "Upcoming",
+      "expired": "Expired"
+    },
+    "noSchemes": {
+      "title": "No schemes found",
+      "description": "Try adjusting your search criteria or filters"
+    }
+  },
+  "hub": {
+    "title": "Knowledge Hub",
+    "search": "Search articles...",
+    "categories": {
+      "all": "All Topics",
+      "techniques": "Farming Techniques",
+      "irrigation": "Irrigation Methods",
+      "organic": "Organic Farming",
+      "pest": "Pest Management",
+      "technology": "Smart Agriculture",
+      "climate": "Climate Resilience"
+    },
+    "types": {
+      "all": "All",
+      "article": "Article",
+      "video": "Video",
+      "infographic": "Infographic"
+    },
+    "filters": {
+      "type": "Content Type",
+      "language": "Language",
+      "sort": "Sort By"
+    },
+    "sortOptions": {
+      "recent": "Most Recent",
+      "popular": "Most Popular",
+      "liked": "Most Liked",
+      "time": "Reading Time"
+    },
+    "readTime": "min read",
+    "readMore": "Read More",
+    "share": "Share",
+    "noArticles": {
+      "title": "No articles found",
+      "description": "Try adjusting your search criteria or filters"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "tabs": {
+      "profile": "Profile",
+      "history": "Disease History",
+      "bookmarks": "Bookmarks",
+      "settings": "Settings"
+    },
+    "personal": {
+      "title": "Personal Information",
+      "edit": "Edit",
+      "cancel": "Cancel",
+      "save": "Save Changes",
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "region": "Region/State",
+      "language": "Preferred Language"
+    },
+    "history": {
+      "title": "Disease Detection History"
+    },
+    "bookmarks": {
+      "title": "Saved Resources"
+    },
+    "settings": {
+      "notifications": "Notification Preferences",
+      "privacy": "Privacy & Security",
+      "changePassword": "Change Password",
+      "privacySettings": "Privacy Settings",
+      "deleteAccount": "Delete Account"
+    },
+    "notifications": {
+      "email": "Email Notifications",
+      "sms": "SMS Notifications",
+      "push": "Push Notifications",
+      "weather": "Weather Alerts",
+      "schemes": "New Schemes & Updates",
+      "diseases": "Disease Alerts"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "View",
+    "download": "Download",
+    "upload": "Upload",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "loadMore": "Load More",
+    "viewAll": "View All",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "open": "Open",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK",
+    "action": "Action",
+    "creating": "Creating...",
+    "playAudio": "Play Audio"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिंदी (Hindi)",
+    "te": "తెలుగు (Telugu)",
+    "ta": "தமிழ் (Tamil)",
+    "bn": "বাংলা (Bengali)",
+    "mr": "मराठी (Marathi)",
+    "pa": "ਪੰਜਾਬੀ (Punjabi)"
+  },
+  "regions": {
+    "andhraPradesh": "Andhra Pradesh",
+    "bihar": "Bihar",
+    "gujarat": "Gujarat",
+    "haryana": "Haryana",
+    "karnataka": "Karnataka",
+    "madhyaPradesh": "Madhya Pradesh",
+    "maharashtra": "Maharashtra",
+    "punjab": "Punjab",
+    "rajasthan": "Rajasthan",
+    "tamilNadu": "Tamil Nadu",
+    "telangana": "Telangana",
+    "uttarPradesh": "Uttar Pradesh",
+    "westBengal": "West Bengal"
+  }
+}

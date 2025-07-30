@@ -1,0 +1,151 @@
+{
+  "app": {
+    "name": "স্মার্ট কৃষি সহায়ক",
+    "tagline": "আপনার বুদ্ধিমান কৃষি সঙ্গী"
+  },
+  "navigation": {
+    "home": "হোম",
+    "dashboard": "ড্যাশবোর্ড",
+    "detect": "রোগ সনাক্তকরণ",
+    "chatbot": "এগ্রিবট",
+    "news": "সংবাদ",
+    "schemes": "প্রকল্প",
+    "hub": "জ্ঞান কেন্দ্র",
+    "profile": "প্রোফাইল",
+    "login": "লগইন",
+    "register": "নিবন্ধন",
+    "logout": "লগআউট"
+  },
+  "auth": {
+    "login": {
+      "title": "আবার স্বাগতম",
+      "subtitle": "আপনার কৃষি ড্যাশবোর্ডে সাইন ইন করুন",
+      "email": "ইমেইল ঠিকানা",
+      "password": "পাসওয়ার্ড",
+      "remember": "আমাকে মনে রাখুন",
+      "forgot": "পাসওয়ার্ড ভুলে গেছেন?",
+      "submit": "সাইন ইন করুন",
+      "signing": "সাইন ইন হচ্ছে...",
+      "noAccount": "স্মার্ট কৃষি সহায়কে নতুন?",
+      "createAccount": "আপনার অ্যাকাউন্ট তৈরি করুন"
+    },
+    "register": {
+      "title": "আপনার অ্যাকাউন্ট তৈরি করুন",
+      "subtitle": "হাজার হাজার স্মার্ট কৃষকের সাথে যোগ দিন",
+      "name": "পূর্ণ নাম",
+      "email": "ইমেইল ঠিকানা",
+      "password": "পাসওয়ার্ড",
+      "confirmPassword": "পাসওয়ার্ড নিশ্চিত করুন",
+      "region": "অঞ্চল/রাজ্য",
+      "language": "ভাষা",
+      "terms": "আমি সেবার শর্তাবলী এবং গোপনীয়তা নীতিতে সম্মত",
+      "submit": "অ্যাকাউন্ট তৈরি করুন",
+      "creating": "অ্যাকাউন্ট তৈরি হচ্ছে...",
+      "hasAccount": "ইতিমধ্যে অ্যাকাউন্ট আছে?",
+      "signIn": "আপনার অ্যাকাউন্টে সাইন ইন করুন"
+    }
+  },
+  "dashboard": {
+    "greeting": {
+      "morning": "সুপ্রভাত",
+      "afternoon": "নমস্কার",
+      "evening": "শুভ সন্ধ্যা",
+      "subtitle": "আজ আপনার খামারে কী ঘটছে"
+    },
+    "stats": {
+      "temperature": "তাপমাত্রা",
+      "humidity": "আর্দ্রতা",
+      "season": "ঋতু",
+      "activeCrops": "সক্রিয় ফসল"
+    },
+    "quickActions": {
+      "title": "দ্রুত কর্ম",
+      "detectDisease": "রোগ সনাক্ত করুন",
+      "askAgriBot": "এগ্রিবটকে জিজ্ঞাসা করুন",
+      "latestNews": "সর্বশেষ সংবাদ",
+      "knowledgeHub": "জ্ঞান কেন্দ্র"
+    },
+    "cropCalendar": {
+      "title": "ফসল ক্যালেন্ডার",
+      "currentSeason": "বর্তমান ঋতু",
+      "activeCropsTitle": "সক্রিয় ফসল"
+    },
+    "weather": {
+      "title": "আবহাওয়া",
+      "humidity": "আর্দ্রতা",
+      "wind": "বাতাস",
+      "rainChance": "বৃষ্টির সম্ভাবনা",
+      "feelsLike": "অনুভূতি",
+      "farmingActivities": "কৃষি কার্যক্রম",
+      "weatherAlerts": "আবহাওয়া সতর্কতা",
+      "forecast": "৩-দিনের পূর্বাভাস",
+      "lastUpdated": "সর্বশেষ আপডেট",
+      "loading": "আবহাওয়া ডেটা লোড হচ্ছে...",
+      "error": "আবহাওয়া ডেটা লোড করতে ব্যর্থ",
+      "tryAgain": "আবার চেষ্টা করুন",
+      "useCurrentLocation": "বর্তমান অবস্থান ব্যবহার করুন",
+      "usingCurrentLocation": "বর্তমান অবস্থান ব্যবহার করছে",
+      "activities": {
+        "irrigation": "সেচ",
+        "spraying": "স্প্রে",
+        "harvesting": "ফসল কাটা",
+        "sowing": "বীজ বপন"
+      },
+      "conditions": {
+        "tooHot": "খুব গরম",
+        "tooWindy": "খুব বাতাস",
+        "goodConditions": "ভাল অবস্থা",
+        "tooWet": "খুব ভেজা",
+        "tooCold": "খুব ঠান্ডা"
+      }
+    },
+    "diseaseAlerts": {
+      "title": "রোগ সতর্কতা",
+      "checkCrops": "আমার ফসল পরীক্ষা করুন"
+    },
+    "agriBot": {
+      "title": "এগ্রিবটকে জিজ্ঞাসা করুন",
+      "subtitle": "আপনার কৃষি প্রশ্নের তাৎক্ষণিক উত্তর পান",
+      "startChat": "চ্যাট শুরু করুন"
+    },
+    "latestUpdates": {
+      "title": "সর্বশেষ আপডেট",
+      "viewAll": "সব দেখুন"
+    }
+  },
+  "common": {
+    "loading": "লোড হচ্ছে...",
+    "error": "ত্রুটি",
+    "success": "সফলতা",
+    "cancel": "বাতিল",
+    "save": "সংরক্ষণ",
+    "edit": "সম্পাদনা",
+    "delete": "মুছুন",
+    "view": "দেখুন",
+    "download": "ডাউনলোড",
+    "upload": "আপলোড",
+    "search": "অনুসন্ধান",
+    "filter": "ফিল্টার",
+    "sort": "সাজান",
+    "loadMore": "আরো লোড করুন",
+    "viewAll": "সব দেখুন",
+    "back": "পিছনে",
+    "next": "পরবর্তী",
+    "previous": "পূর্ববর্তী",
+    "close": "বন্ধ",
+    "open": "খুলুন",
+    "yes": "হ্যাঁ",
+    "no": "না",
+    "ok": "ঠিক আছে",
+    "action": "কর্ম"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिंदी (Hindi)",
+    "te": "తెలుగు (Telugu)",
+    "ta": "தமிழ் (Tamil)",
+    "bn": "বাংলা (Bengali)",
+    "mr": "मराठी (Marathi)",
+    "pa": "ਪੰਜਾਬੀ (Punjabi)"
+  }
+}

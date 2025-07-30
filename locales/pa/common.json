@@ -1,0 +1,151 @@
+{
+  "app": {
+    "name": "ਸਮਾਰਟ ਖੇਤੀ ਸਹਾਇਕ",
+    "tagline": "ਤੁਹਾਡਾ ਬੁੱਧੀਮਾਨ ਖੇਤੀ ਸਾਥੀ"
+  },
+  "navigation": {
+    "home": "ਘਰ",
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+    "detect": "ਬਿਮਾਰੀ ਪਛਾਣ",
+    "chatbot": "ਐਗਰੀਬੋਟ",
+    "news": "ਖਬਰਾਂ",
+    "schemes": "ਯੋਜਨਾਵਾਂ",
+    "hub": "ਗਿਆਨ ਕੇਂਦਰ",
+    "profile": "ਪ੍ਰੋਫਾਈਲ",
+    "login": "ਲਾਗਇਨ",
+    "register": "ਰਜਿਸਟਰ",
+    "logout": "ਲਾਗਆਉਟ"
+  },
+  "auth": {
+    "login": {
+      "title": "ਮੁੜ ਜੀ ਆਇਆਂ ਨੂੰ",
+      "subtitle": "ਆਪਣੇ ਖੇਤੀ ਡੈਸ਼ਬੋਰਡ ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ",
+      "email": "ਈਮੇਲ ਪਤਾ",
+      "password": "ਪਾਸਵਰਡ",
+      "remember": "ਮੈਨੂੰ ਯਾਦ ਰੱਖੋ",
+      "forgot": "ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?",
+      "submit": "ਸਾਈਨ ਇਨ ਕਰੋ",
+      "signing": "ਸਾਈਨ ਇਨ ਹੋ ਰਿਹਾ ਹੈ...",
+      "noAccount": "ਸਮਾਰਟ ਖੇਤੀ ਸਹਾਇਕ ਲਈ ਨਵੇਂ ਹੋ?",
+      "createAccount": "ਆਪਣਾ ਖਾਤਾ ਬਣਾਓ"
+    },
+    "register": {
+      "title": "ਆਪਣਾ ਖਾਤਾ ਬਣਾਓ",
+      "subtitle": "ਹਜ਼ਾਰਾਂ ਸਮਾਰਟ ਕਿਸਾਨਾਂ ਨਾਲ ਜੁੜੋ",
+      "name": "ਪੂਰਾ ਨਾਮ",
+      "email": "ਈਮੇਲ ਪਤਾ",
+      "password": "ਪਾਸਵਰਡ",
+      "confirmPassword": "ਪਾਸਵਰਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
+      "region": "ਖੇਤਰ/ਰਾਜ",
+      "language": "ਭਾਸ਼ਾ",
+      "terms": "ਮੈਂ ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ ਅਤੇ ਗੋਪਨੀਯਤਾ ਨੀਤੀ ਨਾਲ ਸਹਿਮਤ ਹਾਂ",
+      "submit": "ਖਾਤਾ ਬਣਾਓ",
+      "creating": "ਖਾਤਾ ਬਣਾਇਆ ਜਾ ਰਿਹਾ ਹੈ...",
+      "hasAccount": "ਪਹਿਲਾਂ ਤੋਂ ਖਾਤਾ ਹੈ?",
+      "signIn": "ਆਪਣੇ ਖਾਤੇ ਵਿੱਚ ਸਾਈਨ ਇਨ ਕਰੋ"
+    }
+  },
+  "dashboard": {
+    "greeting": {
+      "morning": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ",
+      "afternoon": "ਨਮਸਕਾਰ",
+      "evening": "ਸ਼ੁਭ ਸ਼ਾਮ",
+      "subtitle": "ਅੱਜ ਤੁਹਾਡੇ ਖੇਤ ਵਿੱਚ ਕੀ ਹੋ ਰਿਹਾ ਹੈ"
+    },
+    "stats": {
+      "temperature": "ਤਾਪਮਾਨ",
+      "humidity": "ਨਮੀ",
+      "season": "ਮੌਸਮ",
+      "activeCrops": "ਸਰਗਰਮ ਫਸਲਾਂ"
+    },
+    "quickActions": {
+      "title": "ਤੇਜ਼ ਕਾਰਵਾਈਆਂ",
+      "detectDisease": "ਬਿਮਾਰੀ ਪਛਾਣੋ",
+      "askAgriBot": "ਐਗਰੀਬੋਟ ਨੂੰ ਪੁੱਛੋ",
+      "latestNews": "ਤਾਜ਼ੀਆਂ ਖਬਰਾਂ",
+      "knowledgeHub": "ਗਿਆਨ ਕੇਂਦਰ"
+    },
+    "cropCalendar": {
+      "title": "ਫਸਲ ਕੈਲੰਡਰ",
+      "currentSeason": "ਮੌਜੂਦਾ ਮੌਸਮ",
+      "activeCropsTitle": "ਸਰਗਰਮ ਫਸਲਾਂ"
+    },
+    "weather": {
+      "title": "ਮੌਸਮ",
+      "humidity": "ਨਮੀ",
+      "wind": "ਹਵਾ",
+      "rainChance": "ਬਰਸਾਤ ਦੀ ਸੰਭਾਵਨਾ",
+      "feelsLike": "ਮਹਿਸੂਸ ਹੁੰਦਾ ਹੈ",
+      "farmingActivities": "ਖੇਤੀ ਗਤੀਵਿਧੀਆਂ",
+      "weatherAlerts": "ਮੌਸਮ ਚੇਤਾਵਨੀਆਂ",
+      "forecast": "3-ਦਿਨਾਂ ਦਾ ਪੂਰਵ-ਅਨੁਮਾਨ",
+      "lastUpdated": "ਆਖਰੀ ਵਾਰ ਅਪਡੇਟ ਕੀਤਾ ਗਿਆ",
+      "loading": "ਮੌਸਮ ਡੇਟਾ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+      "error": "ਮੌਸਮ ਡੇਟਾ ਲੋਡ ਕਰਨ ਵਿੱਚ ਅਸਫਲ",
+      "tryAgain": "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+      "useCurrentLocation": "ਮੌਜੂਦਾ ਸਥਾਨ ਵਰਤੋ",
+      "usingCurrentLocation": "ਮੌਜੂਦਾ ਸਥਾਨ ਵਰਤ ਰਿਹਾ ਹੈ",
+      "activities": {
+        "irrigation": "ਸਿੰਚਾਈ",
+        "spraying": "ਛਿੜਕਾਅ",
+        "harvesting": "ਵਾਢੀ",
+        "sowing": "ਬੀਜਾਈ"
+      },
+      "conditions": {
+        "tooHot": "ਬਹੁਤ ਗਰਮ",
+        "tooWindy": "ਬਹੁਤ ਹਵਾ",
+        "goodConditions": "ਚੰਗੀ ਸਥਿਤੀ",
+        "tooWet": "ਬਹੁਤ ਗਿੱਲਾ",
+        "tooCold": "ਬਹੁਤ ਠੰਡਾ"
+      }
+    },
+    "diseaseAlerts": {
+      "title": "ਬਿਮਾਰੀ ਚੇਤਾਵਨੀਆਂ",
+      "checkCrops": "ਮੇਰੀਆਂ ਫਸਲਾਂ ਦੀ ਜਾਂਚ ਕਰੋ"
+    },
+    "agriBot": {
+      "title": "ਐਗਰੀਬੋਟ ਨੂੰ ਪੁੱਛੋ",
+      "subtitle": "ਆਪਣੇ ਖੇਤੀ ਸਵਾਲਾਂ ਦੇ ਤੁਰੰਤ ਜਵਾਬ ਪਾਓ",
+      "startChat": "ਚੈਟ ਸ਼ੁਰੂ ਕਰੋ"
+    },
+    "latestUpdates": {
+      "title": "ਤਾਜ਼ੇ ਅਪਡੇਟ",
+      "viewAll": "ਸਭ ਵੇਖੋ"
+    }
+  },
+  "common": {
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+    "error": "ਗਲਤੀ",
+    "success": "ਸਫਲਤਾ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "save": "ਸੇਵ ਕਰੋ",
+    "edit": "ਸੰਪਾਦਨ",
+    "delete": "ਮਿਟਾਓ",
+    "view": "ਵੇਖੋ",
+    "download": "ਡਾਊਨਲੋਡ",
+    "upload": "ਅਪਲੋਡ",
+    "search": "ਖੋਜ",
+    "filter": "ਫਿਲਟਰ",
+    "sort": "ਕ੍ਰਮਬੱਧ ਕਰੋ",
+    "loadMore": "ਹੋਰ ਲੋਡ ਕਰੋ",
+    "viewAll": "ਸਭ ਵੇਖੋ",
+    "back": "ਪਿੱਛੇ",
+    "next": "ਅਗਲਾ",
+    "previous": "ਪਿਛਲਾ",
+    "close": "ਬੰਦ ਕਰੋ",
+    "open": "ਖੋਲ੍ਹੋ",
+    "yes": "ਹਾਂ",
+    "no": "ਨਹੀਂ",
+    "ok": "ਠੀਕ ਹੈ",
+    "action": "ਕਾਰਵਾਈ"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिंदी (Hindi)",
+    "te": "తెలుగు (Telugu)",
+    "ta": "தமிழ் (Tamil)",
+    "bn": "বাংলা (Bengali)",
+    "mr": "मराठी (Marathi)",
+    "pa": "ਪੰਜਾਬੀ (Punjabi)"
+  }
+}
