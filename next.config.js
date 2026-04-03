@@ -15,9 +15,6 @@ const nextConfig = {
     ],
   },
   
-  // Optimize for production
-  swcMinify: true,
-  
   // Configure webpack for better performance
   webpack: (config, { isServer }) => {
     // Optimize bundle size

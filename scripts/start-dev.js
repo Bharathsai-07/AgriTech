@@ -6,15 +6,47 @@ const path = require('path');
 
 console.log('🧹 Cleaning up build artifacts...');
 
+// Use native removal first because OneDrive and Windows can make rimraf fail on .next internals.
+function removeWithRetries(targetPath) {
+  fs.rmSync(targetPath, {
+    recursive: true,
+    force: true,
+    maxRetries: 8,
+    retryDelay: 150,
+  });
+}
+
 // Function to safely remove directory
 function safeRemoveDir(dirPath) {
+  if (!fs.existsSync(dirPath)) {
+    return;
+  }
+
+  console.log(`Removing ${dirPath}...`);
+
   try {
-    if (fs.existsSync(dirPath)) {
-      console.log(`Removing ${dirPath}...`);
+    removeWithRetries(dirPath);
+    return;
+  } catch (nativeError) {
+    try {
       execSync(`rimraf "${dirPath}"`, { stdio: 'inherit' });
+      return;
+    } catch (rimrafError) {
+      // Last resort for locked/corrupt .next entries: rename and continue so next dev can recreate fresh output.
+      if (dirPath === '.next') {
+        try {
+          const staleName = `.next_stale_${Date.now()}`;
+          fs.renameSync(dirPath, staleName);
+          console.warn(`Warning: Could not fully remove .next, moved it to ${staleName}`);
+          return;
+        } catch (renameError) {
+          console.warn(`Warning: Could not remove ${dirPath}:`, renameError.message);
+          return;
+        }
+      }
+
+      console.warn(`Warning: Could not remove ${dirPath}:`, rimrafError.message);
     }
-  } catch (error) {
-    console.warn(`Warning: Could not remove ${dirPath}:`, error.message);
   }
 }
 

@@ -189,7 +189,7 @@ export default function CropCalendarTimeline() {
     }
   }
 
-  const getActivityStatus = (activity: Activity): string => {
+  const getActivityStatus = (activity: Activity): keyof typeof statusColors => {
     if (activity.isCompleted) return 'completed'
     
     const today = new Date()

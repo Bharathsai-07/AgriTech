@@ -2,6 +2,12 @@ import mongoose from 'mongoose'
 import bcrypt from 'bcryptjs'
 
 const UserSchema = new mongoose.Schema({
+  clerkId: {
+    type: String,
+    required: [true, 'Clerk ID is required'],
+    unique: true,
+    index: true,
+  },
   name: {
     type: String,
     required: [true, 'Please provide a name'],
@@ -13,12 +19,6 @@ const UserSchema = new mongoose.Schema({
     unique: true,
     lowercase: true,
     match: [/^\w+([.-]?\w+)*@\w+([.-]?\w+)*(\.\w{2,3})+$/, 'Please provide a valid email'],
-  },
-  password: {
-    type: String,
-    required: [true, 'Please provide a password'],
-    minlength: [6, 'Password must be at least 6 characters'],
-    select: false, // Don't include password in queries by default
   },
   phone: {
     type: String,
@@ -102,28 +102,10 @@ const UserSchema = new mongoose.Schema({
   timestamps: true,
 })
 
-// Hash password before saving
-UserSchema.pre('save', async function(next) {
-  if (!this.isModified('password')) return next()
-  
-  try {
-    const salt = await bcrypt.genSalt(12)
-    this.password = await bcrypt.hash(this.password, salt)
-    next()
-  } catch (error) {
-    next(error)
-  }
-})
-
-// Compare password method
-UserSchema.methods.comparePassword = async function(candidatePassword) {
-  return await bcrypt.compare(candidatePassword, this.password)
-}
-
-// Remove password from JSON output
+// Remove password field and related methods (handled by Clerk)
+// Keep only the toJSON method for response formatting
 UserSchema.methods.toJSON = function() {
   const userObject = this.toObject()
-  delete userObject.password
   return userObject
 }
 

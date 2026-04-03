@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server'
 import ttsService from '@/lib/tts-service'
 
+export const dynamic = 'force-dynamic'
+
 export async function POST(request) {
   try {
     const { text, language = 'en', speed = 120, pitch = 50, volume = 100 } = await request.json()

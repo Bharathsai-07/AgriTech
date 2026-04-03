@@ -63,3 +63,18 @@ Thumbs.db
 .cache/
 .parcel-cache/
 .eslintcache
+# clerk configuration (can include secrets)
+/.clerk/
+CLERK_MIGRATION.md
+CLERK_SETUP_SUMMARY.md
+.gitignore
+.gitignore
+.gitignore
+.gitignore
+.gitignore
+COMPLETELY_FIXED.md
+AUTH_DISABLED.md
+ERROR_FIXED.md
+FINAL_CHANGES_SUMMARY.md
+FIX_ERROR_NOW.md
+GET_CLERK_KEYS.md

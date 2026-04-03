@@ -1,5 +1,7 @@
 import { NextResponse } from 'next/server'
 
+export const dynamic = 'force-dynamic'
+
 // Simple test endpoint to verify seeding functionality
 export async function GET(request) {
   try {

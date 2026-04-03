@@ -160,7 +160,7 @@ function NewsPageContent() {
         
         if (response.ok) {
           const data = await response.json()
-          const bookmarkIds = new Set(data.bookmarks.map((bookmark: any) => bookmark.newsId))
+          const bookmarkIds = new Set<string>(data.bookmarks.map((bookmark: any) => String(bookmark.newsId)))
           setBookmarkedItems(bookmarkIds)
           console.log('Bookmarks loaded:', bookmarkIds.size)
         } else if (response.status === 401) {
@@ -194,13 +194,17 @@ function NewsPageContent() {
     setShowAllNews(true)
   }
 
-  const handleReadMore = (source: any) => {
+  const handleReadMore = (item: any) => {
+    const source = item.source
+
     if (typeof source === 'object' && source.url) {
       window.open(source.url, '_blank', 'noopener,noreferrer')
-    } else if (typeof source === 'string') {
-      // If it's just a string, we can't open it as a URL
-      console.log('Source URL not available')
+      return
     }
+
+    // Fallback: open a web search so the button remains useful even without a direct source URL.
+    const query = encodeURIComponent(`${item.title} ${item.region} agriculture news`)
+    window.open(`https://www.google.com/search?q=${query}`, '_blank', 'noopener,noreferrer')
   }
 
   // Reset display when filters change
@@ -479,14 +483,9 @@ function NewsPageContent() {
                 </div>
                 
                 <button 
-                  onClick={() => handleReadMore(item.source)}
-                  className={`flex items-center space-x-1 ${
-                    typeof item.source === 'object' && item.source.url
-                      ? 'text-primary-600 hover:text-primary-700'
-                      : 'text-gray-400 cursor-not-allowed'
-                  }`}
-                  disabled={!(typeof item.source === 'object' && item.source.url)}
-                  title={typeof item.source === 'object' && item.source.url ? 'Open source article' : 'Source link not available'}
+                  onClick={() => handleReadMore(item)}
+                  className="flex items-center space-x-1 text-primary-600 hover:text-primary-700"
+                  title={typeof item.source === 'object' && item.source.url ? 'Open source article' : 'Source link unavailable, opening related search'}
                 >
                   <span>Read more</span>
                   <ExternalLink className="w-4 h-4" />

@@ -121,7 +121,7 @@ export default function KnowledgeHubPage() {
 
       const dynamicCategories = categoriesData.categories.map((cat: any) => {
         // Create consistent category IDs
-        let categoryId = cat._id.toLowerCase()
+        const categoryId = cat._id.toLowerCase()
           .replace(/\s+&\s+/g, '-') // Replace " & " with "-"
           .replace(/\s+/g, '-') // Replace spaces with "-"
           .replace(/[^a-z0-9-]/g, '') // Remove special characters except hyphens
